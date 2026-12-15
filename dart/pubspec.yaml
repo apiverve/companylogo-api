@@ -1,0 +1,16 @@
+name: apiverve_companylogo
+description: "Company Logo finds the logo and icons a company declares on its own website from its domain: apple-touch-icon, favicon and other icon links, web app manifest icons, the organization logo in its structured data and its social sharing image. It reads the site's home page live and returns the URLs with their declared sizes and formats; it does not host or alter the images. The Free plan returns the best logo; paid plans return every variant."
+version: 1.2.8
+homepage: https://apiverve.com/marketplace/companylogo?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/companylogo-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
