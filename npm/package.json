@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/companylogo",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "description": "Company Logo finds the logo and icons a company declares on its own website from its domain: apple-touch-icon, favicon and other icon links, web app manifest icons, the organization logo in its structured data and its social sharing image. It reads the site's home page live and returns the URLs with their declared sizes and formats; it does not host or alter the images. The Free plan returns the best logo; paid plans return every variant.",
   "main": "index.js",
   "types": "index.d.ts",
